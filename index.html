@@ -1,130 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>劉孝軒 | Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>劉孝軒 | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-    <!-- 導覽列 -->
-    <header>
-        <nav>
-            <h2>My Portfolio</h2>
-            <a href="#about">關於我</a>
-            <a href="#skills">個人技能</a>
-            <a href="#experience">個人經歷</a>
-            <a href="#projects">作品集</a>
-            <a href="#contact">聯絡方式</a>
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- 個人資訊 -->
-        <section id="about">
-            <div class="avatar">PHOTO</div>
-            <h1>劉孝軒</h1>
-            <h3>輔仁大學 醫資系 一年級</h3>
-
-            <p>
-                你好，我是劉孝軒，目前就讀輔仁大學醫資系一年級。
-                我的 MBTI 是 ENFP，平時喜歡唱歌，
-                也希望能在大學期間探索更多不同的興趣與可能性。
-            </p>
-
-            <a href="#projects">探索我的作品</a>
-        </section>
-
-        <!-- 技能展示 -->
-        <section id="skills">
-            <h2>Skills 個人技能</h2>
-
-            <div class="skills-container">
-                <p>技能一（待補充）</p>
-                <p>技能二（待補充）</p>
-                <p>技能三（待補充）</p>
-            </div>
-        </section>
-
-        <!-- 個人經歷 -->
-        <section id="experience">
-            <h2>Experience 個人經歷</h2>
-
-            <div class="timeline">
-
-                <div class="timeline-item">
-                    <h3>國中時期｜慈文國中</h3>
-                    <p>就讀慈文國中。</p>
-                </div>
-
-                <div class="timeline-item">
-                    <h3>高中時期｜永豐高中</h3>
-                    <p>就讀永豐高中。</p>
-                </div>
-
-                <div class="timeline-item">
-                    <h3>大學一年級｜輔仁大學</h3>
-                    <p>就讀輔仁大學醫資系，開始大學生活。</p>
-                    <p>參加制服趴與耶誕舞會，體驗不同的校園活動。</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- 專案作品集 -->
-        <section id="projects">
-            <h2>Projects 專案作品集</h2>
-
-            <div class="project-container">
-
-                <article class="project-card">
-                    <h3>作品一（待補充）</h3>
-                    <p>作品介紹：待補充</p>
-                    <p>角色分工：待補充</p>
-                    <p>使用技術：待補充</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>作品二（待補充）</h3>
-                    <p>作品介紹：待補充</p>
-                    <p>角色分工：待補充</p>
-                    <p>使用技術：待補充</p>
-                </article>
-
-                <article class="project-card">
-                    <h3>作品三（待補充）</h3>
-                    <p>作品介紹：待補充</p>
-                    <p>角色分工：待補充</p>
-                    <p>使用技術：待補充</p>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- 聯絡方式 -->
-        <section id="contact">
-            <h2>Contact 聯絡方式</h2>
-
-            <p>Email：
-                <a href="mailto:lindaliu0727@gmail.com">
-                    lindaliu0727@gmail.com
-                </a>
-            </p>
-
-            <a href="https://github.com/lindaliu0727-oss">
-                My GitHub
-            </a>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 劉孝軒. All Rights Reserved.</p>
-    </footer>
-
+<header>
+  <nav aria-label="主要導覽">
+    <a class="brand" href="#about">HSIAO-HSUAN<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about">關於我</a><a href="#skills">個人技能</a><a href="#experience">個人經歷</a><a href="#projects">作品集</a><a href="#contact">聯絡方式</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <!-- 個人介紹與示意頭像 -->
+  <section id="about" class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">HELLO · MY PERSONAL PORTFOLIO</p>
+      <h1>你好，我是<br>劉孝軒<span>.</span></h1>
+      <p class="subtitle">輔仁大學｜醫資系一年級</p>
+      <p>我的 MBTI 是 ENFP，平時喜歡唱歌。希望在大學期間探索更多不同的興趣與可能性。</p>
+      <div class="hero-actions"><a class="button" href="#projects">探索我的作品 ↗</a><a class="secondary-link" href="#contact">聯絡我</a></div>
+    </div>
+    <div class="portrait">
+      <div class="avatar" role="img" aria-label="個人頭像示意圖">
+        <svg viewBox="0 0 160 160" aria-hidden="true" focusable="false"><circle cx="80" cy="59" r="30" fill="currentColor"/><path d="M22 151c0-34 24-57 58-57s58 23 58 57" fill="currentColor"/></svg>
+      </div>
+      <p>PROFILE / 示意圖</p>
+      <div class="portrait-tags"><span>ENFP</span><span>喜歡唱歌</span></div>
+    </div>
+  </section>
+  <!-- 技能區：後續以兩個分支比較展示方式 -->
+  <section id="skills">
+    <div class="section-heading"><span>01 / SKILLS</span><h2>個人技能</h2></div>
+    <div class="skills-container">
+      <p>簡報製作</p><p>團隊合作</p><p>Canva</p>
+    </div>
+  </section>
+  <section id="experience">
+    <div class="section-heading"><span>02 / EXPERIENCE</span><h2>個人經歷</h2></div>
+    <div class="timeline">
+      <article class="timeline-item"><span class="period">國中時期</span><h3>慈文國中</h3><p>就讀慈文國中。</p></article>
+      <article class="timeline-item"><span class="period">高中時期</span><h3>永豐高中</h3><p>高中期間擔任人文社社長。</p></article>
+      <article class="timeline-item"><span class="period">大學一年級</span><h3>輔仁大學 · 醫資系</h3><p>參加制服趴與耶誕舞會，體驗大學校園活動。</p></article>
+    </div>
+  </section>
+  <section id="projects">
+    <div class="section-heading"><span>03 / SELECTED WORK</span><h2>專案作品集</h2></div>
+    <div class="project-container">
+      <article class="project-card"><div class="project-cover cover-one" aria-hidden="true"><span>01</span><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="8" y="10" width="48" height="34" rx="4"/><path d="M32 44v10m-13 0h26M17 35l10-10 8 5 11-11"/></svg></div><div class="project-copy"><p class="eyebrow">PRESENTATION</p><h3>大學職涯規劃簡報</h3><p>以大學階段的職涯規劃為主題的簡報作品。</p><p class="role">參與者：劉孝軒｜詳細分工待補充</p></div></article>
+      <article class="project-card"><div class="project-cover cover-two" aria-hidden="true"><span>02</span><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17 7 32l15 15m20-30 15 15-15 15M37 12 27 52"/></svg></div><div class="project-copy"><p class="eyebrow">PROGRAMMING</p><h3>Java 課堂作業</h3><p>Java 程式設計課程中的學習作業。</p><p class="role">參與者：劉孝軒｜詳細分工待補充</p></div></article>
+      <article class="project-card"><div class="project-cover cover-three" aria-hidden="true"><span>03</span><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M32 16c-8-7-17-8-26-5v38c9-3 18-2 26 5 8-7 17-8 26-5V11c-9-3-18-2-26 5Zm0 0v38M13 22h11m-11 8h11m16-8h11m-11 8h11"/></svg></div><div class="project-copy"><p class="eyebrow">SELF-DIRECTED LEARNING</p><h3>高中自主學習</h3><p>高中階段的自主學習作品，詳細主題待補充。</p><p class="role">參與者：劉孝軒｜詳細分工待補充</p></div></article>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="section-heading"><span>04 / CONTACT</span><h2>聯絡方式</h2></div>
+    <p>歡迎透過電子郵件與我聯繫。</p>
+    <div class="contact-links"><a href="mailto:lindaliu0727@gmail.com">lindaliu0727@gmail.com</a><a href="https://github.com/lindaliu0727-oss">GitHub ↗</a></div>
+  </section>
+</main>
+<footer>© 2026 劉孝軒 · Personal Portfolio</footer>
+<button id="back-to-top" type="button" aria-label="回到頂部" hidden>↑</button>
 </body>
 </html>
