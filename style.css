@@ -55,3 +55,6 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:24px}
 @media(max-width:900px){.project-container{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:36px;gap:20px}}
 @media(max-width:600px){html{scroll-padding-top:150px}nav{justify-content:center;padding:12px;gap:8px}.brand{width:100%;text-align:center}.nav-links{justify-content:center;gap:6px 14px}.nav-links a{font-size:13px}main{padding:14px}section{padding:24px 20px;margin-bottom:16px}.hero{grid-template-columns:1fr;padding:32px 22px;gap:12px}.portrait{grid-row:1;padding:0}.avatar{width:120px}.hero h1{font-size:38px}.project-container{grid-template-columns:1fr}.section-heading h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* B：技能標籤雲 */
+.skills-tags{display:flex;flex-wrap:wrap;gap:12px}.skill-tag{display:inline-block;border:1px solid #dbcbb7;background:#eee3d4;color:#654b36;border-radius:999px;padding:10px 22px;font-weight:600;transition:transform .25s}.skill-tag:nth-child(2){background:#e1e8e2;color:#425b49}.skill-tag:nth-child(3){background:#f1e2dc;color:#745248}.skill-tag:hover{transform:translateY(-3px)}
