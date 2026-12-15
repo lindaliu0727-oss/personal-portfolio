@@ -55,3 +55,6 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:24px}
 @media(max-width:900px){.project-container{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:36px;gap:20px}}
 @media(max-width:600px){html{scroll-padding-top:150px}nav{justify-content:center;padding:12px;gap:8px}.brand{width:100%;text-align:center}.nav-links{justify-content:center;gap:6px 14px}.nav-links a{font-size:13px}main{padding:14px}section{padding:24px 20px;margin-bottom:16px}.hero{grid-template-columns:1fr;padding:32px 22px;gap:12px}.portrait{grid-row:1;padding:0}.avatar{width:120px}.hero h1{font-size:38px}.project-container{grid-template-columns:1fr}.section-heading h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* A：技能進度條 */
+.skills-bars label{display:block;margin:12px 0 4px;font-weight:600}.skills-bars progress{width:100%;height:14px;accent-color:var(--accent)}
